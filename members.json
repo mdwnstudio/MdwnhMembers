@@ -45,6 +45,12 @@
     { "slug": "abdullah",       "name": "عبدالله",    "dbKey": "عبدالله",     "discordId": "587637167979757591",  "email": "everlingwoods@gmail.com",    "gender": "m", "telegramHandle": null,               "telegramName": "Abdullah Majid Bin Katta" },
     { "slug": "ubay",           "name": "أُبي",       "dbKey": "أُبي",        "discordId": "658664407668228116",  "email": "obaist218@gmail.com",        "gender": "m", "telegramHandle": "OB44Y",            "telegramName": null },
     { "slug": "saeed",          "name": "سعيد",       "dbKey": "سعيد",        "discordId": "384805517979156482",  "email": "hamoduf88@icloud.com",       "gender": "m", "active": false, "telegramHandle": "hamoduf", "telegramName": null },
+    { "slug": "iman",           "name": "إيمان",      "dbKey": "إيمان",      "discordId": null,                  "email": "bb1369360@gmail.com",         "gender": "f", "telegramHandle": null, "telegramName": null },
+    { "slug": "ghadir",         "name": "غدير",       "dbKey": "غدير",       "discordId": null,                  "email": "ghadir.dalloul90@gmail.com",  "gender": "f", "telegramHandle": null, "telegramName": null },
+    { "slug": "tuqa",           "name": "تقى",        "dbKey": "تقى",        "discordId": null,                  "email": "tuqayassin@gmail.com",        "gender": "f", "telegramHandle": null, "telegramName": null },
+    { "slug": "wafa",           "name": "وفاء",       "dbKey": "وفاء",       "discordId": null,                  "email": "wfaaalmhmady38@gmail.com",    "gender": "f", "telegramHandle": null, "telegramName": null },
+    { "slug": "amouna",         "name": "أمونة",      "dbKey": "أمونة",      "discordId": null,                  "email": "amounamaziouna100@gmail.com", "gender": "f", "telegramHandle": null, "telegramName": null },
+    { "slug": "najm",           "name": "نجم",        "dbKey": "نجم",        "discordId": null,                  "email": "aljowharah.007@gmail.com",    "gender": "f", "telegramHandle": null, "telegramName": null },
     { "slug": "siraj",          "name": "سراج",       "dbKey": "سراج",        "discordId": null,                  "email": null,                        "gender": null, "dummy": true, "telegramHandle": null, "telegramName": null }
   ]
 }
