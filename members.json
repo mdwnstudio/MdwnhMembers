@@ -18,7 +18,7 @@
   "avatarBase": "avatars",
   "adminSlug": "nawaf",
   "members": [
-    { "slug": "nawaf",          "name": "نواف",       "dbKey": "نواف",        "discordId": "292276027823095829",  "email": "iioiiioii99909@gmail.com",   "gender": "m", "admin": true, "telegramHandle": "Nwa99i99",        "telegramName": null },
+    { "slug": "nawaf",          "name": "نواف",       "dbKey": "نواف",        "discordId": "292276027823095829",  "email": "iioiiioii99909@gmail.com",   "gender": "m", "admin": true, "telegramHandle": "Nwa99i99",        "telegramName": null, "dialect": "سعودية" },
     { "slug": "al-shaeera",     "name": "الشعيرة",    "dbKey": "الشعيرة",     "discordId": "1019357346641739806", "email": "mohmdsheeta23@gmail.com",    "gender": "m", "telegramHandle": "Mu_4rtz",          "telegramName": null, "dialect": "ليبية" },
     { "slug": "omar",           "name": "عمر",        "dbKey": "عمر",         "discordId": "1069103376807243806", "email": "houranio159@gmail.com",      "gender": "m", "telegramHandle": null,               "telegramName": "Omar .h", "dialect": "أردنية" },
     { "slug": "maito",          "name": "مايتو",      "dbKey": "مايتو",       "discordId": "1111718176875630664", "email": "mait00.ns745@gmail.com",     "gender": "m", "telegramHandle": "mait_00",          "telegramName": null, "dialect": "سعودية" },
