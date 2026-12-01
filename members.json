@@ -51,7 +51,7 @@
     { "slug": "tuqa",           "name": "تقى",        "dbKey": "تقى",        "discordId": "967507273830264922", "email": "tuqayassin@gmail.com",        "gender": "f", "telegramHandle": null, "telegramName": null },
     { "slug": "wafa",           "name": "وفاء",       "dbKey": "وفاء",       "discordId": "818409558459678721","email": "wfaaalmhmady38@gmail.com",    "gender": "f", "telegramHandle": null, "telegramName": null },
     { "slug": "amouna",         "name": "أمونة",      "dbKey": "أمونة",      "discordId": "1412931630406041701","email": "amounamaziouna100@gmail.com", "gender": "f", "telegramHandle": null, "telegramName": null },
-    { "slug": "najm",           "name": "نجم",        "dbKey": "نجم",        "discordId": null,                  "email": "aljowharah.007@gmail.com",    "gender": "f", "telegramHandle": null, "telegramName": null },
+    { "slug": "najm",           "name": "نجم",        "dbKey": "نجم",        "discordId": "1575908714504921218", "email": "aljowharah.007@gmail.com",    "gender": "f", "telegramHandle": null, "telegramName": null },
     { "slug": "siraj",          "name": "سراج",       "dbKey": "سراج",        "discordId": null,                  "email": null,                        "gender": null, "dummy": true, "telegramHandle": null, "telegramName": null }
   ]
 }
