@@ -10,6 +10,7 @@ Consumed **live at runtime** by:
 | MdwnhPoints | `mdwnstudio/MdwnhPoints` | avatars + gender (صحبة الفجر) |
 | MdwnhYearPrepare | `iioiiioii99909-commits/MdwnhYearPrepare` | roster + avatars + gender |
 | MdwnhCafe | `mdwnstudio/MaqrMdwnh` | Discord-UID → member lookup |
+| Analytics dashboard (mdwn.studio/analytics) | `yousseff64/Mdwnh` | emails of active, real members: who may read the numbers |
 
 ## Consuming it
 
@@ -49,6 +50,7 @@ See `_fields` inside `members.json`. Key gotchas:
 - `discordId` is a **string** to preserve integer precision.
 - `telegramHandle` → `@username` (no `@`), for `t.me/<handle>` links. `null` if the member has no Telegram username set.
 - `telegramName` → fallback Telegram **display name** to search by when `telegramHandle` is `null`. `null` if not applicable (e.g. the dummy profile).
+- `email` decides who may read the **analytics dashboard**: a member signs in there with the Google account of this exact address. Changing it, or setting `"active": false`, changes access the next time an admin opens the dashboard (or after `node tools/sync-team.mjs` in the Mdwnh repo). Unlike the دليل الفريق gate, this one is a lock: the address alone is not enough, the person must own the Google account.
 
 ## Grabbing this into a site (agent prompt)
 
