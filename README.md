@@ -28,6 +28,7 @@ Everything lives in [`members.json`](members.json). To…
 
 - **Add a member:** add an object to `members[]` + drop their picture at `avatars/<slug>.png`.
 - **Change details:** edit their object (name, email, gender, discordId…).
+- **Rename a member:** change `name` only. `slug` and `dbKey` are keys their data is filed under and never move (عبدالرحمن is still `abu-bandar` / `أبو بندر`). MdwnhYearPrepare files by `name`, so add the old one to `YP_KEPT_KEY` there **first**; then `display` in `mdwnstudio/Members/profiles.json` and the bundled `members.json` in MdwnhLibrary.
 - **Remove:** delete their object (optionally keep the avatar).
 - **Deactivate (keep data, hide from sites):** set `"active": false`.
 
