@@ -51,7 +51,7 @@ See `_fields` inside `members.json`. Key gotchas:
 - `discordId` is a **string** to preserve integer precision.
 - `telegramHandle` → `@username` (no `@`), for `t.me/<handle>` links. `null` if the member has no Telegram username set.
 - `telegramName` → fallback Telegram **display name** to search by when `telegramHandle` is `null`. `null` if not applicable (e.g. the dummy profile).
-- `track` → the member's **المسار**: `المتفرغ`, `المشارك` or `المبادر`. Every member carries one; a new member without it counts as `المبادر`.
+- `track` → the member's **المسار**: `المتفرغ`, `المشارك` or `المبادر`. The leader (`admin`) and the test profile (`dummy`) have none: show no label for them. Anyone else without it counts as `المبادر`.
 - `email` decides who may read the **analytics dashboard**: a member signs in there with the Google account of this exact address. Changing it, or setting `"active": false`, changes access the next time an admin opens the dashboard (or after `node tools/sync-team.mjs` in the Mdwnh repo). Unlike the دليل الفريق gate, this one is a lock: the address alone is not enough, the person must own the Google account.
 
 ## Grabbing this into a site (agent prompt)
